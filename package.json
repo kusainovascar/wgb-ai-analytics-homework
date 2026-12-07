@@ -1,0 +1,10 @@
+{
+  "name": "wgb-ai-analytics-homework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sanitized educational extract of Wyndham Garden Burabay AI analytics project",
+  "type": "commonjs",
+  "scripts": {
+    "test:pii": "node --test tests/piiMasker.test.js"
+  }
+}
