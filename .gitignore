@@ -1,0 +1,24 @@
+# Never commit credentials, private customer data or historical backups
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+analytics_pseudonym.key
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+data/database.json
+backups/
+scratch/
+logs/
+*.log
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
